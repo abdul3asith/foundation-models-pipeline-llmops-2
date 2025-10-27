@@ -1,0 +1,6 @@
+scripts/data/
+scripts/output-data-requirements/cleaned-data/*.jsonl
+scripts/output-data-requirements/*.pt
+scripts/language_model/*.pt
+# scirpts/language_model/data/*.pt
+scripts/language_model/data/*.pt
